@@ -1,0 +1,6 @@
+{
+  "图片": ["jpg", "jpeg", "png", "gif", "webp", "heic"],
+  "文档": ["pdf", "docx", "xlsx", "pptx", "txt", "md"],
+  "视频": ["mp4", "mov", "mkv"],
+  "压缩包": ["zip", "7z", "rar"]
+}
